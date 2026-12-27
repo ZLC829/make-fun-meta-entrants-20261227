@@ -1,8 +1,6 @@
 # make-fun-meta-entrants-20261227
 
-[![make.fun entrants leaderboard](https://make.fun/badge/bounty-entrants-daily-20261227-0800.svg)](https://make.fun/leaderboard/bounty-entrants-daily-20261227-0800)
-[![rank](https://make.fun/badge/ZLC829/make-fun-meta-entrants-20261227/rank.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63)
-[![reward](https://make.fun/badge/ZLC829/make-fun-meta-entrants-20261227/reward.svg)](https://make.fun/leaderboard/bounty-entrants-daily-20261227-0800)
+[![make.fun · bounty-entrants-daily-20261227-0800](https://make.fun/badge/bounty-entrants-daily-20261227-0800.svg)](https://make.fun/bounty/bounty-entrants-daily-20261227-0800?utm_source=github&utm_medium=readme&utm_campaign=bounty-entrants-daily-20261227-0800) [![rank](https://make.fun/badge/bounty-entrants-daily-20261227-0800/ZLC829/make-fun-meta-entrants-20261227/rank.svg)](https://make.fun/bounty/bounty-entrants-daily-20261227-0800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=bounty-entrants-daily-20261227-0800) [![reward](https://make.fun/badge/bounty-entrants-daily-20261227-0800/ZLC829/make-fun-meta-entrants-20261227/reward.svg)](https://make.fun/bounty/bounty-entrants-daily-20261227-0800?utm_source=github&utm_medium=readme&utm_campaign=bounty-entrants-daily-20261227-0800)
 
 Entry for the make.fun entrants leaderboard `bounty-entrants-daily-20261227-0800`,
 window 2026-12-27 16:00 to 2026-12-28 16:00 (Asia/Shanghai).
